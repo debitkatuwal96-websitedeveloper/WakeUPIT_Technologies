@@ -1,0 +1,9 @@
+|                      Role | Access                                                                                                            |
+| ------------------------: | ----------------------------------------------------------------------------------------------------------------- |
+|               🧑‍💼 Admin | Full control: manage students, staff, fees, marks, attendance, payroll, assets, reports, create other staff users |
+|             🧾 Accountant | Fees, invoices, ledgers, refunds, financial reports                                                               |
+|             🧑‍🏫 Teacher | Mark attendance, enter/view marks, view timetable                                                                 |
+|                  🧑‍💼 HR | Manage staff profiles, payroll, leaves                                                                            |
+|              📚 Librarian | Manage books, issue/return, fines                                                                                 |
+| 👨‍👩‍👧 Parents/Students | View-only: fees ledger, marksheet, attendance, timetable                                                          |
+
